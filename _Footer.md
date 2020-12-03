@@ -1,0 +1,1 @@
+CO452 App05: Stock App | Jose Gomes, student ID: 22019481
