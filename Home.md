@@ -58,28 +58,19 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message | Error: you need to enter a name | |
 | 08 | Remove Product | id = 103| Product removed | 103: Google Pixel 4A stock level: 0 was removed | |
 | 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message | PRODUCT ID:231 NOT FOUND | |
-| 10 | Print All Products | Print Chosen | 4 products listed | *GomesStockList All 10 Products* | My list has 10 initial products so if I PrintAll it will show 10 items instead of 4 |
+| 10 | Print All Products | Print Chosen | 10 products listed | *GomesStockList All 10 Products* | |
 | 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 | Product Delivered:112 Audi stock level: 8 | |
 | 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message |  | |
 | 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 |  | |   
 | 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 |  | |   
 | 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message |  | |   
 | 16 | Search Product | id = 101 | 1 Product Listed | Product: 101: Samsung Galaxy S20 stock level: 0 | |
-| 17 | Low Stock | amount = 10 | 10 Products Listed | *Low Stock Products
-* 
- | |
-
-*Rename should have been added, and rename with a blank name*
-
-*The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
-
-[Tests 1 to 7.txt]()   
-[Tests 8 to 17.txt]()   
+| 17 | Low Stock | amount = 10 | 10 Products Listed | *Low Stock Products* | |
 
 ## Evaluation (10  Marks)
 *Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
-* Bar code feature
-* Feature 2
+* Implement bar codes features
+* Add orders addresses
 * Feature 3
 * Feature 4
 * Feature 5
