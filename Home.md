@@ -1,5 +1,4 @@
 # App05: Product Stock Application (with console based UI)
-*Students need to take a copy of this wiki page for their documentation, See [Wiki Documentation](https://github.com/BNU-CO452/BlueJ-Apps/wiki/CO452-Wiki-Documentation) which has a link to a video demonstration*
 ## Description
 This is the first BlueJ application that will offer a user interface so that the application can be run by a user without using the BlueJ Object Bench.  It is based on the Stock Manager which contained a list of products that were being stocked and sold.
 
@@ -35,7 +34,7 @@ Once the basic menu is working then extend the menu to offer the following addit
 *Rename should have been added!*
 ## Program Design
 ### UML: Use Case Diagram
-![UML: Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/UCD-App05.jpg)
+![UML: Use Case Diagram](https://github.com/BNU-Comp-Mario/BlueJ-PartA/blob/master/images/uml-usecasediagram.PNG)
 
 ### UML: Class Diagram (10 marks)
 #### Visual Paradigm
@@ -45,7 +44,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 *The student must replace this UML diagram with their own class diagram!*
 
-![UML: Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Class%20Diagram1.jpg)   
+![UML: Class Diagram](https://github.com/BNU-Comp-Mario/BlueJ-PartA/blob/master/images/uml-classdiagram.PNG)   
 ## Testing
 
 ### Black Box Testing (10 marks)
@@ -79,7 +78,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 ## Evaluation (10  Marks)
 *Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
-* Feature 1
+* Bar code feature
 * Feature 2
 * Feature 3
 * Feature 4
