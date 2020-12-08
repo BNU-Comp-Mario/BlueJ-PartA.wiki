@@ -71,6 +71,6 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 *Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
 * Implement bar codes features
 * Add orders addresses
-* Feature 3
-* Feature 4
-* Feature 5
+* Store items on a secure database
+* Upgrade from CGI to a GUI
+* Add users with different levels of permissions
