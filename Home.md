@@ -42,8 +42,6 @@ Visual Paradigm is a full CASE (Computer Aided Software Engineering) tool that c
 
 Please watch this video [How to Create Class and Use Case Diagrams using Visual Paradigm](https://www.youtube.com/watch?v=_eiKjYQ99ZM&feature=youtu.be&ab_channel=DerekPeacock)
 
-*The student must replace this UML diagram with their own class diagram!*
-
 ![UML: Class Diagram](https://github.com/BNU-Comp-Mario/BlueJ-PartA/blob/master/images/uml-classdiagram.PNG)   
 ## Testing
 
@@ -51,13 +49,13 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 *The student must complete the following black box tests.  The actual product and id can be changed*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Add Product | id = 111,<br/> Name = "Samsung Galaxy S10" | Product added |  | |
-| 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S20" | Product added |  | |
-| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added |  | |
-| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added |  | |
-| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added |  | |
-| 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "New Product" | Error Message |  |  |
-| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message |  | |
+| 01 | Add Product | id = 111,<br/> Name = “Audi”  | Product added | Product added: 111 Audi 0 | |
+| 02 | Add Product | id = 112,<br/> Name = “BMW” | Product added | Product added: 112 BMW 0 | |
+| 03 | Add Product | id = 113,<br/> Name = “AMG” | Product added | Product added: 113 AMG 0 | |
+| 04 | Add Product | id = 114,<br/> Name = “RS” | Product added | Product added: 114 0 | |
+| 05 | Add Product | id = 115,<br/> Name = “Cupra” | Product added | Product added: 115 Cupra 0 | |
+| 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "New Product" | Error Message | Error: this product ID already exists |  |
+| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message | Error: you need to enter a name | |
 | 08 | Remove Product | id = 113| Product removed |  | |
 | 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message |  | |
 | 10 | Print All Products | Print Chosen | 4 products listed |  | |
