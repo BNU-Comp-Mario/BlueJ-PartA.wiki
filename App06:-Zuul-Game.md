@@ -56,9 +56,9 @@ My "Zuul Game" is inspired in the "Colossal Cave Adventure" game. There are 8 ro
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
 ###
-1.
-2.
-3.
+1. One variable was out of place. (Was inside a cycle and was always resetting.)
+2. Struggled with the objective. "While" cycle was good but I had my "if" outside of the "while" and it never reached the "if statement". 
+3. In the beginning I was not sure about what classes I had to create.
 4.
 5.
 6.
