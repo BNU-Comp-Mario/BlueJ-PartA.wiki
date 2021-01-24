@@ -16,29 +16,28 @@ My "Zuul Game" is inspired in the "Colossal Cave Adventure" game. There are 8 ro
 ![My Design](https://github.com/BNU-Comp-Mario/BlueJ-PartA/blob/master/images/app06-casediagram.PNG)
 
 ## Black Box Testing (40 marks for 20 Black Box Tests)
-*Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 02 | West from Valley | "Go West" from valley | No exit message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |
-| 04 |-----|------|------|------|------|  
-| 05 |-----|------|------|------|------|  
-| 06 |-----|------|------|------|------|  
-| 07 |-----|------|------|------|------|  
-| 08 |-----|------|------|------|------|  
-| 09 |-----|------|------|------|------|  
-| 10 |-----|------|------|------|------|  
-| 11 |-----|------|------|------|------|  
-| 12 |-----|------|------|------|------|  
-| 13 |-----|------|------|------|------|  
-| 14 |-----|------|------|------|------|  
-| 15 |-----|------|------|------|------|  
-| 16 |-----|------|------|------|------|  
-| 17 |-----|------|------|------|------|  
-| 18 |-----|------|------|------|------|  
-| 19 |-----|------|------|------|------|  
-| 20 |-----|------|------|------|------|    
+| 01 | West from Outside  | "go west" from outside | Enter Pub | You are in the campus pub. | Exits: "Exits: east" |    
+| 02 | Pick Energetic Drink | "pick" in Pub | Pick energetic drink | You picked an energetic drink | |    
+| 03 | Show Inventory | "show" in the pub after picking | Display Energetic Drink | (X) Energetic Drink | There is also an Inventory Layout. |
+| 04 | Drink  Energetic Drink | "drink" | Boost energy | Energy: 140 | Energy was 90 before the test. |  
+| 05 | East from Pub | "go east" | Move Outside | You are outside the main entrance of the university. | There is also energy status and exits displayed. |  
+| 06 | South from Outside | "go south" | Enter Lab | You are outside the main entrance of the university. | There is also energy status and exits displayed. |  
+| 07 | East from Lab | "go east" | Enter Office | You are in the computing admin office. |------|  
+| 08 | South from Office | "go south" | Enter Reception | You are in the reception. |------|  
+| 09 | Pick Item | "pick" | Pick Flashlight | You picked a flashlight |------|  
+| 10 | Try To Pick Item Again | "pick" | Pick Flashlight | There is no items in the room! | Once items are picked they disappear from the room |  
+| 11 | Show Inventory | "show" | Show Inventory | (X) Flashlight |------|  
+| 12 | Show Objective | "goal" | Show Objective | Pick up all three items and get back outside! | To win you only need the knife and the flashlight but to pick both of the items you will need more energy, so you'll need to pick the drink |  
+| 13 | North from Reception | "go north" | Enter Office | You are in the computing admin office. |------|  
+| 14 | West from Office | "go west" | Enter Lab | You are in a computing lab. |------|  
+| 15 | North from Lab | "go north" | Go Outside| You are outside the main entrance of the university. |------|  
+| 16 | East from Outside | "go east" | Enter Theatre | You are in a lecture theatre. |------|  
+| 17 | North from Theatre | "go north" | Enter Gym | You are in the gym. |------|  
+| 18 | East from Gym | "go east" | Enter Nursery | You are in the nursery. |------|  
+| 19 | Pick Item | "pick" | Pick Knife | You picked a knife |------|  
+| 20 | Test Victory | "go *" *until reach outside | Victory Message | Congratulations you won! |------|    
   
 ## Game Walkthroughs (Testing 40% of total)
 1. Going into each of the rooms
