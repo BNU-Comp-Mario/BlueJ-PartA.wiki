@@ -9,7 +9,7 @@ My "Zuul Game" is inspired in the "Colossal Cave Adventure" game. There are 8 ro
 3. Energetic Drink
 
 ###
-!(https://github.com/BNU-Comp-Mario/BlueJ-PartA/blob/master/images/zuulrooms.PNG)
+![Rooms Map](https://github.com/BNU-Comp-Mario/BlueJ-PartA/blob/master/images/zuulrooms.PNG)
 
 ## Software Design
 ### UML Use Case Diagram (20 Marks for 10 use cases)
