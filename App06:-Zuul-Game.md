@@ -8,7 +8,7 @@ My "Zuul Game" is inspired in the "Colossal Cave Adventure" game. There are 8 ro
 2. Flashlight
 3. Energetic Drink
 
-###
+### Map
 ![Rooms Map](https://github.com/BNU-Comp-Mario/BlueJ-PartA/blob/master/images/zuulrooms.PNG)
 
 ## Software Design
