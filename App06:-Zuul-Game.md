@@ -35,7 +35,7 @@ The design must be an extension of this basic design.
 5. Using each item
 6. Using each command word
 7. Updating the player status and score
-## Testing is also provided as a text file in the BlueJ-App06 folder.
+### Testing is also provided as a text file in the BlueJ-App06 folder.
 ![Testing1](https://github.com/BNU-Comp-Mario/BlueJ-PartA/blob/master/images/app06testing1.PNG)
 ![Testing2](https://github.com/BNU-Comp-Mario/BlueJ-PartA/blob/master/images/app06testing2.PNG)
 ![Testing3](https://github.com/BNU-Comp-Mario/BlueJ-PartA/blob/master/images/app06testing3.PNG)
