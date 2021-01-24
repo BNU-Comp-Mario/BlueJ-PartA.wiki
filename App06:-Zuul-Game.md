@@ -28,8 +28,6 @@ The design must be an extension of this basic design.
 | 02 | West from Valley | "Go West" from valley | No exit message |  | |    
 | 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
 ## Game Walkthroughs (Testing 40% of total)
-*To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
-These walkthroughs should include*
 1. Going into each of the rooms
 2. Winning the game
 3. Loosing the game
@@ -37,8 +35,12 @@ These walkthroughs should include*
 5. Using each item
 6. Using each command word
 7. Updating the player status and score
-   
-![Example Game](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-01.jpg)
+## Testing is also provided as a text file in the BlueJ-App06 folder.
+![Testing1](https://github.com/BNU-Comp-Mario/BlueJ-PartA/blob/master/images/app06testing1.PNG)
+![Testing2](https://github.com/BNU-Comp-Mario/BlueJ-PartA/blob/master/images/app06testing2.PNG)
+![Testing3](https://github.com/BNU-Comp-Mario/BlueJ-PartA/blob/master/images/app06testing3.PNG)
+![Testing4](https://github.com/BNU-Comp-Mario/BlueJ-PartA/blob/master/images/app06testing4.PNG)
+
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
 ## Application Evaluation (10 Marks for 5 improvements)
