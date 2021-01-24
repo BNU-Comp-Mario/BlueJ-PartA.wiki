@@ -66,11 +66,11 @@ My "Zuul Game" is inspired in the "Colossal Cave Adventure" game. There are 8 ro
 8.
 9.
 10.
+
 ## Application Evaluation (10 Marks for 5 improvements)
-*An evaluation with list of at least 5 ways the game can be improved or extended.*
 ###
-1.
-2.
-3.
-4.
-5.
+1. Add enemies.
+2. Add friendly interactions with citizens.
+3. Add a timer. 
+4. Add a Player 2.
+5. Add a main menu where the player can chose between play, instructions, controls, records...
