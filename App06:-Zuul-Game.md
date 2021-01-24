@@ -59,7 +59,7 @@ My "Zuul Game" is inspired in the "Colossal Cave Adventure" game. There are 8 ro
 1. One variable was out of place. (Was inside a cycle and was always resetting.)
 2. Struggled with the objective. "While" cycle was good but I had my "if" outside of the "while" and it never reached the "if statement". 
 3. In the beginning I was not sure about what classes I had to create.
-PS: Apart from those 3 issues (which weren't hard to solve) I had no real problems coding this game. I found it easy to make so I can't present any more programming issues unless I start inventing a few...
+4. Apart from those 3 issues (which weren't hard to solve) I had no real problems coding this game. I found it easy to make so I can't present any more programming issues unless I start inventing a few...
 
 ## Application Evaluation (10 Marks for 5 improvements)
 ###
